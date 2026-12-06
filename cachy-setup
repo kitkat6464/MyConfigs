@@ -34,7 +34,7 @@ sudo systemctl set-default graphical.target
 info "Installing Cosmic Desktop..."
 sudo pacman -S --noconfirm \
     cosmic-app-library \
-    cosmic-applets \
+    cosmic-applets  \
     cosmic-bg \
     cosmic-comp \
     cosmic-files \
@@ -57,9 +57,11 @@ sudo pacman -S --noconfirm \
     cosmic-store \
     cosmic-terminal \
     cosmic-text-editor \
+    cosmic-theme-bundles \
     cosmic-viewer \
     cosmic-wallpapers \
-    cosmic-workspaces
+    cosmic-workspaces \
+    popsicle
     
 info "Installing XDG Portal Essentials..."
 sudo pacman -S --noconfirm \
@@ -81,7 +83,7 @@ sudo pacman -S --noconfirm \
     cachyos-gaming-meta
     
 info "Installing ScopeBuddy For GameScope..."
-sudo wget -O /usr/local/bin/scopebuddy https://raw.githubusercontent.com/OpenGamingCollective/ScopeBuddy/refs/tags/1.5.0/bin/scopebuddy
+sudo wget -O /usr/local/bin/scopebuddy https://raw.githubusercontent.com/OpenGamingCollective/ScopeBuddy/refs/tags/1.5.1/bin/scopebuddy
 sudo chmod +x /usr/local/bin/scopebuddy
 sudo ln -s scopebuddy /usr/local/bin/scb
 
